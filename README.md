@@ -42,20 +42,35 @@ Funcionalidades implementadas
 Estructura del proyecto
 
 firebase-auth-lab/
+
 ├── capturas/
+
 │   ├── 01-registro.png
+
 │   ├── 02-usuario-firebase.png
+
 │   ├── 03-inicio-sesion.png
+
 │   ├── 04-panel-privado.png
+
 │   ├── 05-cierre-sesion.png
+
 │   └── 06-proteccion-panel.png
+
 ├── css/
+
 │   └── styles.css
+
 ├── js/
+
 │   └── app.js
+
 ├── dashboard.html
+
 ├── index.html
+
 ├── registro.html
+
 └── README.md
 
 Evidencias del funcionamiento
